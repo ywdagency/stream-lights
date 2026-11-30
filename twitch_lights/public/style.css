@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font: 100%/1.5 system-ui,sans-serif; }
+body { margin: 0; }
+main { max-width: 50rem; margin: auto; padding: 1rem; }
+section { margin-block: 1.5rem; border-top: 1px solid GrayText; }
+button, select, input { font: inherit; max-width: 100%; padding: .35em .5em; margin-block: .25em; }
+a { text-underline-offset: .15em; }
+#notice:not(:empty) { font-weight: 600; }

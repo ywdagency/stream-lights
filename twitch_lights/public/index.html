@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><!--BASE--><meta name="viewport" content="width=device-width, initial-scale=1"><title>Свет для Twitch</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><h1>Свет для Twitch</h1>
+<section id="desktop" hidden><h2>Подключение Home Assistant</h2>
+<p id="ha-current"></p><details id="ha-settings"><summary>Настроить подключение</summary>
+<p><label>Адрес Home Assistant <input id="ha-url" type="url" placeholder="http://homeassistant.local:8123" autocomplete="off"></label></p>
+<p><label>Токен доступа <input id="ha-token" type="password" autocomplete="off"></label></p>
+<p>Токен можно создать в профиле Home Assistant: Безопасность → Долгосрочные токены доступа.</p>
+<button type="button" id="ha-save">Подключить Home Assistant</button><p id="ha-result" role="status"></p>
+</details></section>
+<section><h2>Канал Twitch</h2><p id="channel" aria-live="polite"></p>
+<div id="client-field" hidden><label for="client">Публичный Client ID</label> <input id="client" autocomplete="off" spellcheck="false" size="32">
+<p>В этой сборке ID ещё не задан. Владелец приложения получает его в Twitch Developer Console. Инструкция есть в README. Секрет и пароль вводить сюда не нужно.</p></div>
+<button type="button" id="connect">Подключить Twitch</button>
+<button type="button" id="disconnect" hidden>Отключить канал</button>
+<p id="approval" hidden><a id="activate" target="_blank" rel="noopener noreferrer">Подтвердить вход на Twitch</a> · Код <strong id="code"></strong></p>
+<p id="auth-error" role="status"></p></section>
+<section><h2>Лампа Home Assistant</h2>
+<label for="lights">Цветная лампа</label> <select id="lights"><option value="">Выберите лампу</option></select>
+<button type="button" id="refresh">Обновить список</button> <button type="button" id="save">Сохранить лампу</button>
+<p id="light-info" aria-live="polite"></p><button type="button" id="color">Проверить красный цвет</button>
+<button type="button" id="pulse">Проверить синюю вспышку</button></section>
+<section><h2>События канала</h2><p>Команды чата: <code>!bg red</code>, <code>!bg green</code>, <code>!bg blue</code>. Интервал между командами — минута. Cheer от 100 Bits включает синий свет на четыре секунды.</p>
+<p id="events"></p><p id="last"></p></section><p id="notice" role="status" aria-live="polite"></p></main></body></html>

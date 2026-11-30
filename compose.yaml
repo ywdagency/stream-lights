@@ -1,0 +1,14 @@
+services:
+  stream-lights:
+    build: ./twitch_lights
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8187:8099"
+    environment:
+      MODE: standalone
+      HA_URL: ${HA_URL:?Set HA_URL in .env}
+      HA_TOKEN: ${HA_TOKEN:?Set HA_TOKEN in .env}
+    volumes:
+      - stream-lights-data:/data
+volumes:
+  stream-lights-data:
