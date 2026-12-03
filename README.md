@@ -2,6 +2,12 @@
 
 Зритель пишет `!bg red` — выбранная лампа становится красной. Cheer от 100 Bits включает синий свет на четыре секунды, после чего приложение восстанавливает предыдущее состояние лампы. Вручную проверить оба эффекта можно до подключения канала, без отправки Bits.
 
+## Какую версию выбрать
+
+Если хотите настроить Stream Lights в разделе **Устройства и службы** Home Assistant, выберите нативную интеграцию. Она требует Home Assistant 2026.11 или новее и устанавливается через Marketplace. [Интеграция Stream Lights и инструкция по установке](https://github.com/ywdagency/stream-lights-ha#connect-a-channel)
+
+Для запуска на Windows, в Docker или как отдельного приложения в Home Assistant OS используйте один из вариантов ниже.
+
 [Скачать для Windows 11 · Intel/AMD](https://github.com/ywdagency/stream-lights/releases/latest/download/Stream-Lights-Windows-x64.zip) · [Скачать для Windows 11 · ARM64](https://github.com/ywdagency/stream-lights/releases/latest/download/Stream-Lights-Windows-arm64.zip) · [Добавить в Home Assistant OS](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fywdagency%2Fstream-lights) · [Архив для Docker и локальной установки](https://github.com/ywdagency/stream-lights/releases/latest/download/twitch-lights-source.zip)
 
 ## Что понадобится
